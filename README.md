@@ -29,25 +29,6 @@ The application can:
 * JSON
 * TheMealDB API
 
-## Project Structure
-
-```text
-fridge-to-recipe/
-│
-├── main.py
-├── models.py
-├── api_client.py
-├── storage.py
-├── matcher.py
-├── ui.py
-├── requirements.txt
-│
-├── data/
-│   ├── cache_recipes.json
-│   └── favorites.json
-│
-└── README.md
-```
 
 ## Installation
 
