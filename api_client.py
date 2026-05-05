@@ -1,6 +1,6 @@
 import requests
 from typing import Dict, List, Optional
-from models import Recipe, VegeterianRecipe
+from models import Recipe, VegetarianRecipe
 
 class TheMealDBClient:
     # client for TheMealDB API
@@ -76,7 +76,7 @@ class TheMealDBClient:
             source_url=meal.get("strSource", "")
         )
 
-        if recipe.category.lower() in ["vegeterian", "vegan"]:
-            return VegeterianRecipe(**recipe.to_dict())
+        if recipe.category.lower() in ["vegetarian", "vegan"]:
+            return VegetarianRecipe(**recipe.to_dict())
 
         return recipe
